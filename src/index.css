@@ -121,7 +121,7 @@ All colors MUST be HSL.
 @layer components {
   /* Flashcard specific components */
   .flashcard {
-    @apply relative w-full max-w-md mx-auto aspect-[3/2] cursor-pointer preserve-3d transition-transform duration-700;
+    @apply relative w-full max-w-md mx-auto aspect-[3/2] cursor-pointer transition-transform duration-700;
     transform-style: preserve-3d;
   }
   
@@ -130,9 +130,10 @@ All colors MUST be HSL.
   }
   
   .flashcard-face {
-    @apply absolute inset-0 w-full h-full rounded-xl border border-border backface-hidden flex items-center justify-center p-6 text-center;
+    @apply absolute inset-0 w-full h-full rounded-xl border border-border flex items-center justify-center p-6 text-center;
     background: var(--gradient-card);
     box-shadow: var(--shadow-card);
+    backface-visibility: hidden;
   }
   
   .flashcard-face.back {
