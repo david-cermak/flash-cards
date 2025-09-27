@@ -45,7 +45,7 @@ export const FlashCard = ({ front, back, onAnswer, showControls = true, classNam
 
       {/* Study Controls */}
       {showControls && isFlipped && (
-        <div className="flex gap-3 animate-slide-up">
+        <div className="flex gap-3 animate-in fade-in duration-300">
           <button
             onClick={(e) => {
               e.stopPropagation();
@@ -87,7 +87,7 @@ export const FlashCard = ({ front, back, onAnswer, showControls = true, classNam
       
       {/* Click hint when not flipped */}
       {!isFlipped && (
-        <p className="text-sm text-muted-foreground animate-fade-in">
+        <p className="text-sm text-muted-foreground animate-pulse">
           Click card to reveal answer
         </p>
       )}
